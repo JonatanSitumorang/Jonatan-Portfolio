@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jonatan Situmorang | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">JS.</div>
+    <div class="nav-right">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle">🌙</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-welcome-badge">👋 Welcome to my portfolio</div>
+    <h1>Hi, I'm <span>Jonatan Situmorang</span></h1>
+    <p class="subtitle"></p>
+    <p>I build clean, functional, and user-friendly digital experiences. Let's create something great together.</p>
+    
+    <div class="hero-socials">
+      <a href="" target="_blank" aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+        </svg>
+      </a>
+      <a href="#" target="_blank" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+        </svg>
+      </a>
+      <a href="#" target="_blank" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><circle cx="17.5" cy="6.5" r="1.5"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="hero-buttons">
+      <a href="#contact" class="btn">Let's Connect →</a>
+      <a href="#projects" class="btn outline">View Projects</a>
+    </div>
+
+    <div class="hero-tech-stack">
+      <span>HTML & CSS</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>SQL</span>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="profile-container">
+      <div class="profile-ring"></div>
+      <div class="profile-ring-2"></div>
+      <img src="profil.PNG" alt="Jonatan Situmorang" class="profile-img"
+        onerror="this.style.display='none'; this.parentElement.querySelector('.profile-fallback').style.display='flex';" />
+      <div class="profile-fallback">JS</div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ABOUT -->
+<section id="about" class="fade-in">
+  <h2 class="section-title">About <span>Me</span></h2>
+  <div class="divider"></div>
+
+  <div class="about-grid">
+
+    <!-- KIRI -->
+    <div class="about-left">
+      <div class="about-desc">
+        <p>Hello, I am <strong>Jonatan Situmorang</strong>, a passionate developer with expertise in System Administrator, IT Support, and Artificial Intelligence. I graduated from <span class="highlight">Universitas Putera Batam</span> with a major in <span class="highlight">Engineer Komputer</span>.</p>
+        <p>Having served as an IBM HC-AI Mentor, I specialized in teaching Red Hat Linux and AI integration, developing a deep understanding of enterprise environments and modern system implementation. Currently, as an IT Support Specialist, I leverage this expertise to maintain robust infrastructures, handle advanced troubleshooting, and deliver efficient tech solutions.</p>
+        <p>I'm a proactive problem solver and thrive in collaborative environments — always eager to learn, grow, and bridge the gap between users and complex technology.</p>
+      </div>
+
+      <div class="about-info-cards">
+        <div class="about-info-card">
+          <span class="about-info-icon">🎓</span>
+          <div>
+            <p class="about-info-value">Nama Universitasmu</p>
+            <p class="about-info-sub">Jurusan Kamu</p>
+          </div>
+        </div>
+        <div class="about-info-card">
+          <span class="about-info-icon">💡</span>
+          <div>
+            <p class="about-info-value">Proactive Problem Solver</p>
+            <p class="about-info-sub">Always eager to learn</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-chips">
+        <span>HTML & CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Networking</span>
+        <span>SysAdmin</span>
+      </div>
+
+      <div class="about-buttons">
+        <a href="Jonatan Situmorang - Resume.pdf.pdf.pdf" target="_blank" class="btn">⬇ Download CV</a>
+        <a href="#projects" class="btn outline">View Projects →</a>
+      </div>
+    </div>
+
+    <!-- KANAN -->
+    <div class="about-right">
+      <!-- Skill bars -->
+      <div class="about-skill-cards">
+        <div class="skill-card-bar">
+          <div class="skill-card-bar-header">
+            <div class="skill-card-icon">💻</div>
+            <div>
+              <p class="skill-card-name">Frontend</p>
+              <p class="skill-card-sub">HTML, CSS, JavaScript,</p>
+            </div>
+            <span class="skill-card-pct">60%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 80%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card-bar">
+          <div class="skill-card-bar-header">
+            <div class="skill-card-icon">🖥️</div>
+            <div>
+              <p class="skill-card-name">Remote Support & Helpdesk Tools</p>
+              <p class="skill-card-sub">AnyDesk, TeamViewer, Jira Service Desk, Zendesk</p>
+            </div>
+            <span class="skill-card-pct">75%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 75%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card-bar">
+          <div class="skill-card-bar-header">
+            <div class="skill-card-icon">🔧</div>
+            <div>
+              <p class="skill-card-name">SysAdmin & IT Support</p>
+              <p class="skill-card-sub">OS, Networking, Hardware, Helpdesk</p>
+            </div>
+            <span class="skill-card-pct">85%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 85%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats 2x2 -->
+      <div class="about-stats-grid">
+        <div class="stat-box">
+          <span class="stat-icon">📚</span>
+          <span class="stat-number">3+</span>
+          <span class="stat-label">YRS LEARNING</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-icon">🚀</span>
+          <span class="stat-number">10+</span>
+          <span class="stat-label">PROJECTS</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-icon">💼</span>
+          <span class="stat-number">2+</span>
+          <span class="stat-label">YRS EXP</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-icon">⚙️</span>
+          <span class="stat-number">5+</span>
+          <span class="stat-label">TECH STACKS</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+ <!-- SKILLS -->
+<section id="skills" class="fade-in full-width">
+  <h2 class="section-title">Skills & <span>Technologies</span></h2>
+  <div class="divider"></div>
+  <div class="skills-grid">
+   <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML & CSS">
+      <p class="skill-name">HTML & CSS</p>
+      <span class="skill-cat">FRONTEND</span>
+    </div>
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+      <p class="skill-name">JavaScript</p>
+      <span class="skill-cat">FRONTEND</span>
+    </div>
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+      <p class="skill-name">Python</p>
+      <span class="skill-cat">BACKEND</span>
+    </div>
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="SQL">
+      <p class="skill-name">SQL</p>
+      <span class="skill-cat">DATABASE</span>
+    </div>
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git & GitHub">
+      <p class="skill-name">Git & GitHub</p>
+      <span class="skill-cat">TOOLS</span>
+    </div>
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="UI/UX Design">
+      <p class="skill-name">UI/UX Design</p>
+      <span class="skill-cat">DESIGN</span>
+    </div>
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="OS & SysAdmin">
+      <p class="skill-name">Operating Systems</p>
+      <span class="skill-cat">SYSADMIN</span>
+    </div>
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/networkx/networkx-original.svg" alt="Networking"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+      <span class="skill-emoji-icon" style="display:none">🌐</span>
+      <p class="skill-name">Networking & Troubleshooting</p>
+      <span class="skill-cat">IT SUPPORT</span>
+    </div>
+
+ <div class="skill-card">
+  <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#6c63ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+    <line x1="2" y1="20" x2="22" y2="20"/>
+  </svg>
+  <p class="skill-name">Hardware & Device Maintenance</p>
+  <span class="skill-cat">IT SUPPORT</span>
+</div>
+
+
+    <div class="skill-card">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code">
+      <p class="skill-name">Remote Support & Helpdesk Tools</p>
+      <span class="skill-cat">HELPDESK</span>
+    </div>
+    
+<div class="skill-card">
+  <img src="https://logotyp.us/file/anydesk.svg" alt="AnyDesk">
+  <p class="skill-name">AnyDesk</p>
+  <span class="skill-cat">REMOTE</span>
+</div>
+
+
+  </div>
+
+  <!-- Counter bawah -->
+  <div class="skills-counter">
+    <div class="skills-counter-item">
+      <span class="skills-counter-num">🚀 10+</span>
+      <span class="skills-counter-label">SKILLS MASTERED</span>
+    </div>
+    <div class="skills-counter-item">
+      <span class="skills-counter-num">📚 3</span>
+      <span class="skills-counter-label">SKILL CATEGORIES</span>
+    </div>
+    <div class="skills-counter-item">
+      <span class="skills-counter-num">💻 2+</span>
+      <span class="skills-counter-label">YEARS CODING</span>
+    </div>
+  </div>
+
+
+</section>
+ 
+
+ <!-- PROJECTS -->
+<section id="projects" class="fade-in full-width">
+  <h2 class="section-title">My <span>Projects</span></h2>
+  <div class="divider"></div>
+  <div class="projects-grid">
+
+    <div class="project-card" 
+      data-title="Automated Workflow Engine: Google Sheets, Apps Script & 2Chat API"
+      data-desc="Automated Request Management System via Google Sheets, Apps Script, and Make.com (2Chat API)."
+      data-img="images/project1.jpg"
+      data-tags="Google Sheet,Apps Script,2Chat API"
+      data-demo="https://github.com/JonatanSitumorang/Automated-Workflow-Engine.git"
+      data-code="https://github.com/JonatanSitumorang/Automated-Workflow-Engine.git">
+      <div class="project-img-wrap">
+        <img src="project1.png" alt="Automated Request Management System via Google Sheets, Apps Script, and Make.com (2Chat API)"
+          onerror="this.src=''; this.parentElement.classList.add('no-img');" />
+        <span class="tag">Automation System</span>
+        <div class="project-arrow-btn">→</div>
+      </div>
+      <div class="project-body">
+        <h3>Automated Workflow Engine: Google Sheets, Apps Script & 2Chat API</h3>
+        <p>Automated Request Management System via Google Sheets, Apps Script, and Make.com (2Chat API).</p>
+        <div class="project-tags">
+          <span>Apps Script</span><span>Make.com</span><span>2Chat API</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/JonatanSitumorang/Automated-Workflow-Engine.git" target="_blank">🔗 Live Demo</a>
+          <a href="https://github.com/JonatanSitumorang/Automated-Workflow-Engine.git"target="_blank">📂 GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card"
+      data-title="CCTV Permit System"
+      data-desc="A modern and streamlined web application for requesting CCTV access without requiring a login. This user-friendly platform allows tenants to easily submit their requests."
+      data-img="images/project2.jpg"
+      data-tags="JavaScript,Html,MongoDb"
+      data-demo="https://project-permohonan-izin-cctv.vercel.app/"
+      data-code="https://github.com/JonatanSitumorang/Project-Permohonan-Izin-CCTV.git">
+      <div class="project-img-wrap">
+        <img src="project2.png" alt="Project Two"
+          onerror="this.src=''; this.parentElement.classList.add('no-img');" />
+        <span class="tag">Mobile</span>
+        <div class="project-arrow-btn">→</div>
+      </div>
+      <div class="project-body">
+        <h3>CCTV Permit System</h3>
+        <p>A modern and streamlined web application for requesting CCTV access without requiring a login. This user-friendly platform allows tenants to easily submit their requests.</p>
+        <div class="project-tags">
+          <span>Javascript</span><span>Html</Html></span><span>MongoDB</span>
+        </div>
+        <div class="project-links">
+          <a href="https://project-permohonan-izin-cctv.vercel.app/"target="_blank">🔗 Live Demo</a>
+          <a href="https://github.com/JonatanSitumorang/Project-Permohonan-Izin-CCTV.git"target="_blank">📂 GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card"
+      data-title="Mabey Rekomendaasi Beach"
+      data-desc="A Rekomendation Beach In Batam."
+      data-img="images/project3.jpg"
+      data-tags="Python,SQL,JavaScript"
+      data-demo="https://jonatansitumorang.github.io/mabey.github.io/"
+      data-code="https://jonatansitumorang.github.io/mabey.github.io/">
+      <div class="project-img-wrap">
+        <img src="Mabey.png" alt="Project Three"
+          onerror="this.src=''; this.parentElement.classList.add('no-img');" />
+        <span class="tag">Tool</span>
+        <div class="project-arrow-btn">→</div>
+      </div>
+      <div class="project-body">
+        <h3>Mabey Rekmendation Beach</h3>
+        <p>A Rekomendation Beach In Batam.</p>
+        <div class="project-tags">
+          <span>Python</span><span>SQL</span><span>JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://jonatansitumorang.github.io/mabey.github.io/">🔗 Live Demo</a>
+          <a href="https://jonatansitumorang.github.io/mabey.github.io/">📂 View Code</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div class="project-modal" id="projectModal">
+  <div class="project-modal-overlay" id="modalOverlay"></div>
+  <div class="project-modal-box">
+    <button class="project-modal-close" id="modalClose">✕</button>
+    <div class="project-modal-img-wrap">
+      <img src="" alt="" id="modalImg">
+    </div>
+    <div class="project-modal-body">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <p class="modal-tech-label">TECHNOLOGIES USED</p>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-btns">
+        <a href="#" id="modalDemo" target="_blank" class="modal-btn-demo">🔗 Live Demo</a>
+        <a href="#" id="modalCode" target="_blank" class="modal-btn-code">📂 View Code</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="fade-in full-width">
+  <div class="achievement-badge">🏆 Achievements</div>
+  <h2 class="section-title">My <span>Certifications</span></h2>
+  <p class="cert-subtitle">Professional certifications that validate my skills and knowledge.</p>
+  <div class="divider"></div>
+  <div class="cert-grid">
+
+    <div class="cert-card" data-certlink="https://www.credly.com/badges/1fcbfdf3-125b-44ce-be0c-84da28e7d52b/public_url">
+      <div class="cert-img-wrap">
+        <img src="SertifRHCSA.jpg" alt="Certification 1"
+          onerror="this.src=''; this.parentElement.classList.add('no-img');" />
+        <div class="cert-overlay">
+          <a href="SertifRHCSA.jpg" target="_blank" class="cert-view-btn">View Certificate</a>
+        </div>
+      </div>
+      <div class="cert-body">
+        <span class="cert-badge">🏆</span>
+        <div>
+          <h3>RHCSA</h3>
+          <p class="cert-issuer">RedHat</p>
+        </div>
+        <span class="cert-year">2023</span>
+      </div>
+    </div>
+
+    <div class="cert-card" data-certlink="#">
+      <div class="cert-img-wrap">
+        <img src="Certified HC-AI.png" alt="Certification 2"
+          onerror="this.src=''; this.parentElement.classList.add('no-img');" />
+        <div class="cert-overlay">
+          <a href="Certified HC-AI.png" target="_blank" class="cert-view-btn">View Certificate</a>
+        </div>
+      </div>
+      <div class="cert-body">
+        <span class="cert-badge">💻</span>
+        <div>
+          <h3>Certification Two</h3>
+          <p class="cert-issuer">Advance AI Mentor</p>
+        </div>
+        <span class="cert-year">2024</span>
+      </div>
+    </div>
+
+    <div class="cert-card" data-certlink="#">
+      <div class="cert-img-wrap">
+        <img src="Certifiedmentor.jpg" alt="Certification 3"
+          onerror="this.src=''; this.parentElement.classList.add('no-img');" />
+        <div class="cert-overlay">
+          <a href="Certifiedmentor.jpg" target="_blank" class="cert-view-btn">View Certificate</a>
+        </div>
+      </div>
+      <div class="cert-body">
+        <span class="cert-badge">🎓</span>
+        <div>
+          <h3>Certification Three</h3>
+          <p class="cert-issuer">Issuer Name</p>
+        </div>
+        <span class="cert-year">2024</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERT MODAL -->
+<div class="cert-modal" id="certModal">
+  <div class="cert-modal-overlay" id="certModalOverlay"></div>
+  <div class="cert-modal-box">
+    <button class="cert-modal-close" id="certModalClose">✕</button>
+    <div class="cert-modal-img-wrap">
+      <img src="" alt="" id="certModalImg">
+    </div>
+    <div class="cert-modal-body">
+      <h3 id="certModalTitle"></h3>
+      <p id="certModalIssuer"></p>
+      <div class="cert-modal-footer">
+        <p id="certModalYear"></p>
+        <a href="#" id="certModalLink" target="_blank" class="cert-modal-btn">📄 View Certificate</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+  <section id="contact" class="fade-in full-width">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <div class="divider"></div>
+    <div class="contact-form">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" placeholder="John Doe" />
+      </div>
+      <div class="form-group">
+        <label>Your Email</label>
+        <input type="email" placeholder="john@example.com" />
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Tell me about your project..."></textarea>
+      </div>
+      <button type="submit">Send Message 🚀</button>
+    </div>
+  </section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top-line"></div>
+  <div class="footer-grid">
+
+    <!-- Kolom 1: nama + deskripsi + sosmed -->
+    <div class="footer-col">
+      <div class="footer-logo">Jonatan Situmorang</div>
+      <div class="footer-logo-line"></div>
+      <p class="footer-desc">IT Support & Developer focused on building modern, reliable, and user-friendly digital experiences with clean UI & smooth UX.</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/jonatan-situmorang-ba334a218/" target="_blank" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="https://github.com/JonatanSitumorang" target="_blank" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/jonatan.a17?igsh=MWtyZWIxdjF6OGlvZQ%3D%3D&utm_source=qr" target="_blank" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Kolom 2: quick links -->
+    <div class="footer-col">
+      <h4 class="footer-heading">QUICK LINKS</h4>
+      <ul class="footer-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Kolom 3: contact info dengan icon box -->
+    <div class="footer-col">
+      <h4 class="footer-heading">CONTACT INFO</h4>
+      <div class="footer-contact-list">
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div>
+            <span class="footer-contact-label">EMAIL</span>
+            <a href="mailto:email@example.com">abednegojonatan@gmail.com</a>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <span class="footer-contact-label">LOCATION</span>
+            <span class="footer-contact-value">Batam Kota, Indonesia</span>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.29 6.29l1.19-1.19a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div>
+            <span class="footer-contact-label">PHONE</span>
+            <a href="tel:+62000000000">+62 822-8801-2667</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kolom 4: let's build something -->
+    <div class="footer-col">
+      <h4 class="footer-heading">LET'S BUILD SOMETHING</h4>
+      <p class="footer-desc">Got a project idea, need IT support, or want to collaborate? Let's turn it into something great.</p>
+      <a href="#contact" class="btn footer-cta-btn">Get In Touch ↗</a>
+    </div>
+
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <p>© 2026 Jonatan Situmorang. Made with ❤️ in Indonesia</p>
+    <p class="footer-role">IT SUPPORT & DEVELOPER</p>
+  </div>
+</footer>
+
+
+  <script src="main.js"></script>
+</body>
+</html>
