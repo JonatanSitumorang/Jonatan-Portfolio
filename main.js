@@ -233,7 +233,7 @@ document.querySelectorAll('.skill-card').forEach(card => {
 });
 
 // ========================
-// FORM VALIDATION
+// FORM SUBMISSION
 // ========================
 const form = document.querySelector('.contact-form');
 if (form) {
@@ -242,8 +242,9 @@ if (form) {
   const messageInput = form.querySelector('textarea');
   const submitBtn = form.querySelector('button');
 
-  submitBtn.addEventListener('click', function (e) {
-    e.preventDefault();
+  form.addEventListener('submit', function (e) {
+    // Jangan preventDefault - biarkan form submit ke Formspree
+    // Hanya validate
     [nameInput, emailInput, messageInput].forEach(el => {
       el.style.borderColor = '';
     });
@@ -261,14 +262,13 @@ if (form) {
       messageInput.style.borderColor = 'red';
       isValid = false;
     }
+    
     if (isValid) {
-      submitBtn.textContent = '✅ Message Sent!';
-      submitBtn.style.background = '#00b894';
-      setTimeout(() => {
-        submitBtn.textContent = 'Send Message 🚀';
-        submitBtn.style.background = '';
-        form.reset();
-      }, 3000);
+      submitBtn.textContent = '⏳ Sending...';
+      submitBtn.disabled = true;
+      // Formspree akan handle submit otomatis
+    } else {
+      e.preventDefault(); // Cegah submit jika invalid
     }
   });
 }
