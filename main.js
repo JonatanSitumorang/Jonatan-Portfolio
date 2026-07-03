@@ -243,8 +243,6 @@ if (form) {
   const submitBtn = form.querySelector('button');
 
   form.addEventListener('submit', function (e) {
-    // Jangan preventDefault - biarkan form submit ke Formspree
-    // Hanya validate
     [nameInput, emailInput, messageInput].forEach(el => {
       el.style.borderColor = '';
     });
@@ -263,14 +261,105 @@ if (form) {
       isValid = false;
     }
     
-    if (isValid) {
-      submitBtn.textContent = '⏳ Sending...';
-      submitBtn.disabled = true;
-      // Formspree akan handle submit otomatis
-    } else {
-      e.preventDefault(); // Cegah submit jika invalid
+    if (!isValid) {
+      e.preventDefault();
+      return;
     }
+
+    // Prevent default form submission
+    e.preventDefault();
+    
+    // Show loading state
+    submitBtn.textContent = '⏳ Sending...';
+    submitBtn.disabled = true;
+
+    // Send form via fetch
+    const formData = new FormData(form);
+    fetch('https://formspree.io/f/xpqgokbv', {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    })
+    .then(response => {
+      if (response.ok) {
+        // Show success popup
+        showSuccessPopup();
+        form.reset();
+        submitBtn.textContent = 'Send Message 🚀';
+        submitBtn.disabled = false;
+      } else {
+        showErrorPopup();
+        submitBtn.textContent = 'Send Message 🚀';
+        submitBtn.disabled = false;
+      }
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      showErrorPopup();
+      submitBtn.textContent = 'Send Message 🚀';
+      submitBtn.disabled = false;
+    });
   });
+
+  // Success popup
+  function showSuccessPopup() {
+    const popup = document.createElement('div');
+    popup.style.cssText = `
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #00b894;
+      color: white;
+      padding: 2rem;
+      border-radius: 12px;
+      z-index: 10000;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      font-weight: 600;
+      font-size: 1.1rem;
+      animation: popupSlideIn 0.3s ease;
+    `;
+    popup.innerHTML = '✅ Message Sent Successfully!';
+    
+    document.body.appendChild(popup);
+    
+    setTimeout(() => {
+      popup.style.animation = 'popupSlideOut 0.3s ease';
+      setTimeout(() => popup.remove(), 300);
+    }, 3000);
+  }
+
+  // Error popup
+  function showErrorPopup() {
+    const popup = document.createElement('div');
+    popup.style.cssText = `
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #ff6b6b;
+      color: white;
+      padding: 2rem;
+      border-radius: 12px;
+      z-index: 10000;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      font-weight: 600;
+      font-size: 1.1rem;
+      animation: popupSlideIn 0.3s ease;
+    `;
+    popup.innerHTML = '❌ Failed to send message. Please try again.';
+    
+    document.body.appendChild(popup);
+    
+    setTimeout(() => {
+      popup.style.animation = 'popupSlideOut 0.3s ease';
+      setTimeout(() => popup.remove(), 300);
+    }, 3000);
+  }
 }
 
 /// ========================
