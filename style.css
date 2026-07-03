@@ -1605,10 +1605,45 @@ footer {
   #hero {
     flex-direction: column-reverse;
     text-align: center;
+    padding: 4rem 1.5rem;
+  }
+
+  .hero-content {
+    text-align: center;
+    align-items: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content .subtitle {
+    font-size: 1.1rem;
   }
 
   .hero-content p {
-    margin: 0 auto 2rem;
+    margin: 0 auto 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .hero-socials {
+    justify-content: center;
+    margin: 1.5rem 0;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 0.8rem;
+  }
+
+  .hero-buttons .btn {
+    padding: 0.5rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .hero-tech-stack {
+    justify-content: center;
+    gap: 0.5rem;
   }
 
   .profile-container {
@@ -1620,6 +1655,123 @@ footer {
   .profile-fallback {
     width: 190px;
     height: 190px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 0.8rem 1rem;
+  }
+
+  nav .logo {
+    font-size: 1.2rem;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  #hero {
+    padding: 3rem 1rem;
+    gap: 1.5rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-content .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .hero-content p {
+    font-size: 0.85rem;
+    margin: 0 auto 1rem;
+  }
+
+  .hero-socials {
+    gap: 0.6rem;
+    margin: 1rem 0;
+  }
+
+  .hero-socials a {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    padding: 0.6rem 1rem;
+  }
+
+  .hero-tech-stack {
+    gap: 0.4rem;
+  }
+
+  .hero-tech-stack span {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.6rem;
+  }
+
+  .profile-container {
+    width: 180px;
+    height: 180px;
+  }
+
+  .profile-img,
+  .profile-fallback {
+    width: 160px;
+    height: 160px;
+  }
+
+  section {
+    padding: 2.5rem 1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-info-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .contact-form {
+    max-width: 100%;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 16px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 }
 /* ========================
